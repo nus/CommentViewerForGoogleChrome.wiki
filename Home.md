@@ -9,7 +9,10 @@ Google Chromeで動作するコメントビュアーです。
 
 ブラウザのプラグインのためインストールがとても簡単。
 
-## [インストールする](https://github.com/downloads/nus/CommentViewerForGoogleChrome/NC4GC.crx)
+# ライセンス
+[こちらを読んでからインストールしてください](https://github.com/nus/CommentViewerForGoogleChrome/raw/master/LICENSE.txt)
+
+## [ライセンスに同意してインストールする](https://github.com/downloads/nus/CommentViewerForGoogleChrome/NC4GC.crx)
 
 # 機能一覧
 * コメントをフィルタリング
