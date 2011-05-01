@@ -1,1 +1,1 @@
-![icon](wiki/img/icon.png)ニコ生コメントビュアー For Google Chrome
+![icon](wiki/img/icon.png) ニコニコ生放送用のコメントビュアー For Google Chrome
