@@ -1,1 +1,0 @@
-ニコ生コメントビュアー For Google Chrome
