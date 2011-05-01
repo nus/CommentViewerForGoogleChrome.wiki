@@ -9,6 +9,8 @@ Google Chromeで動作するコメントビュアーです。
 
 ブラウザのプラグインのためインストールがとても簡単。
 
+## [インストールする](https://github.com/downloads/nus/CommentViewerForGoogleChrome/NC4GC.crx)
+
 # 機能一覧
 * コメントをフィルタリング
 * コメントを表示する件数を制限
