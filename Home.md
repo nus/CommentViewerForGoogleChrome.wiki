@@ -21,3 +21,4 @@ Google Chromeで動作するコメントビュアーです。
 
 現状では対応するOSはWindowsのみです。
 
+## [レビュー・改善案・要望・バグ報告](https://spreadsheets.google.com/ccc?key=0Ak-HSBIgDgj4dElmOG5IWUxzVnIzQ2otRk14dUUwanc&hl=ja&authkey=CNHV6-YG)
