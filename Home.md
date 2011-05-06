@@ -20,5 +20,11 @@ Google Chromeで動作するコメントビュアーです。
 * ニックネームを付ける
 
 現状では対応するOSはWindowsのみです。
+Macにも対応予定です。
+
+# 起動方法
+![起動方法](wiki/img/capture02.png)
+
+対象の生放送のページでアイコンをクリックすると起動します。
 
 ## [レビュー・改善案・要望・バグ報告](https://spreadsheets.google.com/viewform?hl=ja&authkey=CNHV6-YG&formkey=dElmOG5IWUxzVnIzQ2otRk14dUUwanc6MQ)
